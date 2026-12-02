@@ -2,13 +2,15 @@
 import React, { useEffect } from "react";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Services from "./pages/Services";
-import Projects from "./pages/Projects";
-import WhyChooseUs from "./pages/WhyChooseUs";
-import Process from "./pages/Process";
-import Contact from "./pages/Contact";
+
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Services from "./Pages/Services";
+import Projects from "./Pages/Projects";
+import WhyChooseUs from "./Pages/WhyChooseUs";
+import Process from "./Pages/Process";
+import Contact from "./Pages/contact";
+
 import "./App.css";
 
 function App() {
